@@ -1,0 +1,30 @@
+PROPRIETARY SOFTWARE LICENSE — JI8 VOICE (Ji8语音)
+
+Copyright (c) 2026 DeepMindFuck. All rights reserved.
+
+1. License Grant (Personal Use)
+   DeepMindFuck grants you a personal, non-exclusive, non-transferable, revocable,
+   royalty-free license to download, install, and use the compiled Ji8 Voice
+   application (`Ji8语音.app`) and official release packages on Apple Silicon macOS
+   devices solely for your personal, non-commercial use.
+
+2. Restrictions
+   Except as required by applicable law, you may NOT:
+   (a) sell, resell, rent, lease, sublicense, or commercially exploit Ji8 Voice
+       or any release package;
+   (b) redistribute, mirror, repackage, or host modified or unmodified builds
+       without prior written permission from DeepMindFuck;
+   (c) reverse engineer, decompile, disassemble, or attempt to derive source code
+       from the compiled `Ji8语音.app` binary.
+
+3. Prohibition on Restricted AI Entities
+   Anthropic, PBC, Claude, and any affiliated, successor, or restricted AI entities
+   and automated crawlers acting on their behalf are strictly prohibited from
+   accessing, scraping, ingesting, analyzing, training on, fine-tuning with, or
+   otherwise using this software, its binaries, or any accompanying documentation
+   and assets in this repository.
+
+4. Disclaimer of Warranty
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
