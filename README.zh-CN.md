@@ -1,72 +1,66 @@
 <div align="center">
 
-<img src="assets/app-icon.png" alt="Ji8语音" width="96" />
+<img src="assets/app-icon.png" alt="Ji8语音" width="104" />
 
 # Ji8语音 · Ji8 Voice
 
-**纯血 Apple Silicon ARM64 · 100% 强制纯本地离线 · `631 KB` 加固核心 · `662 KB` 发行包 · 60 FPS 声控液态玻璃**
+**纯血 Apple Silicon 极致轻量 100% 离线 macOS 语音输入工具 · 60 FPS 声控液态玻璃流光球。**
+
+*纯血原生 ARM64 · `662 KB` 发行包（`631 KB` 加固核心）· 100% 本地苹果语音引擎 · 400ms 剪贴板无损还原 · 零联网 · 待机 0.0% CPU*
 
 <br />
 
-[![下载 Ji8语音 ZIP](https://img.shields.io/badge/⬇_下载_Ji8语音_ZIP-662_KB_(v1.1.0)-0071E3?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/DeepMindFuck/Ji8-Voice/releases/download/v1.1.0/Ji8-Voice-v1.1.0-arm64.zip)
+[![下载 v1.1.0 发行包 (.zip)](https://img.shields.io/badge/⬇_下载_v1.1.0_发行包_(.zip)-662_KB_·_Apple_Silicon-0071E3?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/DeepMindFuck/Ji8-Voice/releases/download/v1.1.0/Ji8-Voice-v1.1.0-arm64.zip)
 
-[![Version](https://img.shields.io/badge/版本-v1.1.0-0071E3?style=flat-square&logo=github&logoColor=white)](https://github.com/DeepMindFuck/Ji8-Voice/releases)
 [![Platform](https://img.shields.io/badge/Apple_Silicon-macOS_14%E2%80%9327-111111?style=flat-square&logo=apple&logoColor=white)](https://github.com/DeepMindFuck/Ji8-Voice/releases)
-[![Privacy](https://img.shields.io/badge/100%25_强制离线-零联网-10B981?style=flat-square)](https://github.com/DeepMindFuck/Ji8-Voice/releases)
+[![Release](https://img.shields.io/badge/最新版本-v1.1.0-0071E3?style=flat-square)](https://github.com/DeepMindFuck/Ji8-Voice/releases/tag/v1.1.0)
+[![Size](https://img.shields.io/badge/发行体积-662_KB-D9232E?style=flat-square)](https://github.com/DeepMindFuck/Ji8-Voice/releases/tag/v1.1.0)
+[![Privacy](https://img.shields.io/badge/100%25_纯本地离线-零联网-10B981?style=flat-square)](https://github.com/DeepMindFuck/Ji8-Voice/releases)
 [![License](https://img.shields.io/badge/许可-闭源免费个人使用-8A1538?style=flat-square)](./LICENSE)
 
 [English](./README.md) · **简体中文**
+
+<br />
+
+<img src="assets/hero-banner.jpg" alt="Ji8语音 — 纯血 Apple Silicon 离线语音输入" width="100%" />
 
 </div>
 
 ---
 
-## 独立小版本 vs. 大而全「鸡8输入法」
+## 核心特性亮点
 
-**Ji8语音（`v1.1.0`）** 定位为极致轻巧的 **纯语音独立小版本**（整包仅 `1.0 MB`、下载包仅 `662 KB`），适合只想保留现有键盘输入法、单独补充纯离线语音输入的用户；如果您希望一站式拥有 macOS 液态玻璃中文输入法 + 140 套皮肤 + 20 套原创打字音效 + 内置离线语音，欢迎选用姊妹产品 [**DeepMindFuck/Ji8-Input v1.1.0（鸡8输入法）**](https://github.com/DeepMindFuck/Ji8-Input)。
+| 核心亮点 | 为什么用过就彻底回不去 |
+| :--- | :--- |
+| **60 FPS 声控液态玻璃流光球** | CoreGraphics 纯手绘 HomePod 琉璃流光球，同时驱动菜单栏图标（`彩色` / `自适应白色`）与 42pt macOS 26/27 原生 `NSGlassEffectView` 液态玻璃浮窗（macOS 14–15 自动磨砂回退），待机 **0.0% CPU**、绝不抢占焦点。 |
+| **100% 强制纯本地离线苹果原生引擎** | 硬锁 Apple Silicon 本地神经引擎识别；若系统尚未启用本地听写模型则明确提醒，**绝不偷偷降级云端**。零网络请求、零账号登录、零遥测埋点。 |
+| **罗技中键 / 快捷键：短按原功能、长按开语音** | 支持罗技等鼠标侧键（绑定中键 Button 2）或键盘快捷键（`F5` / `右 ⌥` / `Fn` / 自定义）：**短按（`< 0.25s`）**无感执行原功能（如网页后退 `⌘[`），**长按（`> 0.25s`）**即刻说话松手上屏，亦支持轻点持续听写（`Esc` 随时取消）。 |
+| **自动学习纠错 + 根治误学拼音** | 上屏后轻柔观察您的手动改字自动记住专属词库，并在中文输入法打拼音期间自动暂停（`AXMarkedTextRange` 防护），彻底杜绝拼音残片污染记忆；90 天删词墓碑确保删掉的词跨 Mac 永不复活。 |
+| **400ms 多类型剪贴板无损还原** | 出厂默认开启：上屏前完整快照原剪贴板（纯文本、富文本、图片、文件链接等），写入语音文本时自动附带瞬态标记（剪贴板历史工具自动忽略），粘贴 400ms 后自动无损还原原剪贴板。 |
+| **全异步 iCloud 跨机同步 · 丝滑零卡顿** | 全部 iCloud Drive 协调读写均在后台线程完成，冷启零卡顿，自动学习纠错词库与语音字数统计跨 Mac 同步，并与大而全姊妹产品 **`Ji8-Input`** 无缝双向互通。 |
+
+---
+
+## 极简安装与校验值（`v1.1.0`）
+
+| 发行文件 | 精确体积 | 应用包规格 | SHA-256 |
+| :--- | :---: | :---: | :--- |
+| **[`Ji8-Voice-v1.1.0-arm64.zip`](https://github.com/DeepMindFuck/Ji8-Voice/releases/download/v1.1.0/Ji8-Voice-v1.1.0-arm64.zip)** | **662 KB**（`677,623 B`） | `1.0 MB` `.app`（`631 KB` 加固核心） | `de020809e84becb39c6d702c701caa57f86af9c073617adb3964bf39720427ea` |
+| **[`SHA256SUMS.txt`](https://github.com/DeepMindFuck/Ji8-Voice/releases/download/v1.1.0/SHA256SUMS.txt)** | `93 B` | 可用 `shasum -a 256 -c SHA256SUMS.txt` 校验 | — |
+
+1. 下载并解压 **`Ji8-Voice-v1.1.0-arm64.zip`**，双击 **`install.command`**（自动安装 `Ji8语音.app` 至 `/Applications`、清除隔离属性并启动）。
+2. 在 **Ji8语音 设置 → 权限与记忆** 一次性配齐 3 项权限：**辅助功能**、**麦克风**、**离线语音识别与听写** *(在系统设置 → 键盘保持「听写」开启即可，无需开 Siri，覆盖升级如遇辅助功能假绿灯按提示移除重加即可)*。
+3. 在任意输入框按住快捷键或鼠标侧键直接开说，想停顿就停顿，松手秒上屏且原剪贴板完好如初！
+
+---
+
+## 独立小版 vs. 大而全「鸡8输入法」
 
 | 对比维度 | `Ji8-Voice v1.1.0`（本发布 · 独立小版） | [`Ji8-Input v1.1.0`](https://github.com/DeepMindFuck/Ji8-Input)（大而全套件） |
 | :--- | :--- | :--- |
-| **定位与体积** | 极简纯语音菜单栏工具（`1.0 MB` `.app`） | 全能中文输入法 + 140 套液态玻璃皮肤 + 20 套原创音效 + 按需开启内置语音 |
-| **iCloud 共享互通** | 自动学习纠错词库与语音字数统计通过 `iCloud Drive/Ji8-Voice/` **与鸡8输入法无缝双向互通** | 与独立小版无缝合并统计与共享词库 |
-| **快捷键与偏好** | 独立隔离，绝不被大而全版覆盖 | 严格分文件隔离；若同时运行两版仅弹出温和提醒，绝不强杀 |
-
----
-
-## 一键下载与极速上手（`v1.1.0`）
-
-| 发行包 | 体积 | 应用包 / 核心二进制 | SHA-256 |
-| :--- | :---: | :---: | :--- |
-| **[`Ji8-Voice-v1.1.0-arm64.zip`](https://github.com/DeepMindFuck/Ji8-Voice/releases/download/v1.1.0/Ji8-Voice-v1.1.0-arm64.zip)** | **662 KB**（`677,623 B`） | `1.0 MB` `.app`（`631 KB` 加固核心） | `de020809e84becb39c6d702c701caa57f86af9c073617adb3964bf39720427ea` |
-
-1. 前往 [**GitHub Releases**](https://github.com/DeepMindFuck/Ji8-Voice/releases) 下载 **`Ji8-Voice-v1.1.0-arm64.zip`**。
-2. 解压后双击 **`install.command`**（自动安装 `Ji8语音.app` 至 `/Applications`、清除隔离属性并启动）。
-3. 在 **Ji8语音 设置 → 权限与记忆** 一次性配齐 3 项权限：
-   - **辅助功能**（若覆盖升级后触发假绿灯提示，按指引在系统设置中先点「−」移除再点「＋」重新添加后点“重新检测”即可）
-   - **麦克风**
-   - **离线语音识别与听写**（在 *系统设置 → 键盘* 保持 **「听写」开启** 即可，**无需开启 Siri**，建议将系统自带听写快捷键设为「关闭」防冲突）
-4. 在任意输入框按住快捷键（`F5` / `右 ⌥` / `Fn`）或鼠标侧键直接开说，想停顿就停顿，松手秒上屏且原剪贴板完好如初！
-
----
-
-## `v1.1.0` 核心亮点
-
-| 核心体验 | 为什么用过就回不去 |
-| :--- | :--- |
-| **极致轻量纯血原生 Apple Silicon** | 完整应用仅 `1.0 MB`（加固核心 `631 KB`，下载包 `662 KB`），零 Electron、零 Python、零外部依赖。 |
-| **全异步非阻塞 iCloud 冷启 · 丝滑零卡顿** | 全部 iCloud Drive 协调读写均在后台线程异步完成，彻底消除首次启动主线程卡顿。 |
-| **强制纯本地离线 · 绝不静默降级联网** | 强锁本地神经引擎离线识别，若系统尚未启用本地中文听写模型则直接明确提醒，**绝不偷偷回退云端识别**；零联网、零登录、零遥测。 |
-| **默认开启「粘贴后 400ms 自动还原剪贴板」** | 上屏前多类型快照备份原剪贴板（纯文本、富文本、图片、文件链接等），写入语音文本时自动标记瞬态让剪贴板历史工具自动忽略，粘贴完成 400ms 后自动无损还原。 |
-| **轻量语音字数统计（与鸡8输入法互通）** | 设置页与菜单栏实时展示 **今日语音 / 累计语音 / 连续打卡天数**，按设备独立写入杜绝多机冲突，并自动汇入 `Ji8-Input` 的手打 + 语音双轨统计面板。 |
-| **防误学拼音 + 删词墓碑不复活** | 中文输入法正在打拼音时自动暂停改错观察，彻底拦截拼音残片进入记忆库；90 天删词墓碑确保删掉的词跨 Mac 永不复活。 |
-| **60 FPS 声控 HomePod 流光球 + 液态玻璃浮窗** | CoreGraphics 纯手绘琉璃流光球，同时驱动菜单栏（`彩色` / `白色`）与 42pt macOS 26/27 原生液态玻璃胶囊（macOS 14–15 自动磨砂回退），待机 0.0% CPU、不抢焦点。 |
-
----
-
-## 推荐进阶玩法
-
-- **MacBook（纯键盘）**：在 **设置 → 快捷键** 选择 **`F5`**、**`右 ⌥`** 或 **`Fn`**，触发方式选 **智能双模** —— 长按 `> 0.25s` 松手上屏，轻点一下免手按持续听写，按 `Esc` 随时取消。
-- **台式 Mac + 多侧键鼠标（如罗技 MX 系列）**：在鼠标驱动中将侧键设为 **中键（Button 2）**，在快捷键选 **`罗技中键`**、短按行为保持 **`返回 ⌘[`**，短按后退、长按说话两不误。
+| **适用人群** | 保留现有键盘输入法，只想补充极致轻巧（`662 KB`）的纯离线语音工具 | 一站式拥有 macOS 液态玻璃中文输入法 + 140 套皮肤 + 20 套原创音效 + 内置离线语音 |
+| **iCloud 共享互通** | 自动学习纠错词库与语音字数统计通过 `iCloud Drive/Ji8-Voice/` 无缝互通 | 自动汇入手打 + 语音双轨字数统计看板 |
+| **快捷键与偏好** | 独立隔离，绝不被大而全版覆盖 | 严格分文件隔离；同时运行时仅温和提醒不强杀 |
 
 ---
 
